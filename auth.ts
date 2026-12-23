@@ -3,6 +3,7 @@
 import NextAuth from "next-auth";
 import type { DefaultSession } from "next-auth";
 import Google from "next-auth/providers/google";
+import "next-auth/jwt";
 
 declare module "next-auth" {
   interface Session {
